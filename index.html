@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Lab – CIT 312</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" 
+        rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" 
+        rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Delicious+Handrawn&display=swap" 
+        rel="stylesheet">
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <style>
+    body {
+      font-family: 'Delicious Handrawn', cursive;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .navbar-brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 25px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-light bg-light">
+    <div class="container">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="cookies/cookie.jpg" alt="Cookie Brand">
+      </a>
+
+      <!-- Hamburger -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu + Search -->
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-5">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Cards -->
+  <div class="container mt-4">
+    <div class="row row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 g-3">
+
+      <!-- CARD TEMPLATE (copy for others) -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Pink Sugar</div>
+          <img src="./cookies/cookie1.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Best Cookie</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 1</h6>
+            <p class="card-text">Judged by Martha!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d1">Click for details</a>
+            <div class="collapse mt-2" id="d1">
+              <p>Extra details about Pink Sugar cookie </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Choc Chip</div>
+          <img src="./cookies/cookie2.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Delicious</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 2</h6>
+            <p class="card-text">A classic favorite!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d2">Click for details</a>
+            <div class="collapse mt-2" id="d2">
+              <p>Extra details about Chocolate Chip </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Kris Kringle</div>
+          <img src="./cookies/cookie3.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Holiday Special</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 3</h6>
+            <p class="card-text">Seasonal delight!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d3">Click for details</a>
+            <div class="collapse mt-2" id="d3">
+              <p>Perfect winter treat </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Fruitcake</div>
+          <img src="./cookies/cookie4.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Sweet & Fruity</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 4</h6>
+            <p class="card-text">Loved by all!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d4">Click for details</a>
+            <div class="collapse mt-2" id="d4">
+              <p>Loaded with fruits </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Gingerbread</div>
+          <img src="./cookies/cookie5.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Spicy Treat</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 5</h6>
+            <p class="card-text">Perfect for holidays!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d5">Click for details</a>
+            <div class="collapse mt-2" id="d5">
+              <p>Classic holiday cookie </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Carrot</div>
+          <img src="./cookies/cookie6.jpg" alt="">
+          <div class="card-body">
+            <h5 class="card-title">Unique Flavor</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 6</h6>
+            <p class="card-text">Healthy twist!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d6">Click for details</a>
+            <div class="collapse mt-2" id="d6">
+              <p>Made with fresh carrots </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col">
+        <div class="card mb-3">
+          <div class="card-header">Rum Raisin</div>
+
+          <img src="./cookies/cookie7.jpg" alt="Rum Raisin Cookie">
+
+          <div class="card-body">
+            <h5 class="card-title">Rich & Sweet</h5>
+            <h6 class="card-subtitle mb-2 text-muted">Category 7</h6>
+            <p class="card-text">A bold classic flavor!</p>
+
+            <a class="card-link" data-bs-toggle="collapse" href="#d7">
+              Click for details
+            </a>
+
+            <div class="collapse mt-2" id="d7">
+              <p>Rum Raisin cookie with deep sweet flavor </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+
+</body>
+</html>
